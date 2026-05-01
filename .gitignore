@@ -1,0 +1,7 @@
+# Ignore these coursework folders
+/Artificial Intelligence/
+/DIP/
+/IIOT and Cloud Computing/
+
+# Ignore local VS Code settings
+/.vscode/
